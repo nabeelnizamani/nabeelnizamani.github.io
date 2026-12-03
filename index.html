@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nabeel Ahmed | Full-Stack and Mobile Developer</title>
+<meta name="description" content="Nabeel Ahmed builds Android apps, web apps and automations. Sindh Textbooks (10K+ downloads), the Feather apps, ParcelsPK and client work for UK and European businesses.">
+<meta property="og:title" content="Nabeel Ahmed | Full-Stack and Mobile Developer">
+<meta property="og:description" content="Android apps, web apps and automations. 10K+ downloads, 100% Job Success on Upwork.">
+<meta property="og:image" content="img/sindh-feature.jpg">
+<style>
+:root{--bg:#0d1117;--card:#161b22;--line:#262d36;--text:#e6edf3;--muted:#9aa5b1;--accent:#3fb950;--accent2:#58a6ff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;background:var(--bg);color:var(--text)}
+a{color:var(--accent2);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1280px;margin:0 auto;padding:0 32px}
+nav{position:sticky;top:0;z-index:5;background:rgba(13,17,23,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+nav b{font-size:17px}
+nav .links a{color:var(--muted);margin-left:22px;font-size:15px}
+nav .links a.cta{color:#0d1117;background:var(--accent);padding:7px 14px;border-radius:8px;font-weight:600}
+header{padding:56px 0 40px}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center}
+h1{font-size:44px;line-height:1.15;margin:0 0 16px;letter-spacing:-.5px}
+h1 span{color:var(--accent)}
+.lead{font-size:19px;color:var(--muted);margin:0 0 24px;max-width:640px}
+.btns a{display:inline-block;padding:11px 20px;border-radius:10px;font-weight:600;margin:0 10px 10px 0}
+.btn1{background:var(--accent);color:#0d1117}
+.btn2{border:1px solid var(--line);color:var(--text)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.stat b{display:block;font-size:30px;color:var(--accent)}
+.stat span{color:var(--muted);font-size:14px}
+section{padding:40px 0;border-top:1px solid var(--line)}
+h2{font-size:28px;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 26px}
+.case{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px}
+.case img.feat{width:100%;border-radius:12px;display:block}
+.case h3{font-size:24px;margin:0 0 4px;display:flex;align-items:center;gap:12px}
+.case h3 img{width:44px;height:44px;border-radius:10px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.tag{font-size:13px;color:var(--muted);border:1px solid var(--line);border-radius:20px;padding:3px 10px}
+ul.pts{padding-left:20px;margin:10px 0}
+ul.pts li{margin:6px 0}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.app{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.app .shot{height:220px;background:#0b0f14;display:flex;justify-content:center;overflow:hidden}
+.app .shot img{height:100%;object-fit:cover;object-position:top}
+.app .body{padding:16px;flex:1;display:flex;flex-direction:column}
+.app .head{display:flex;gap:10px;align-items:center;margin-bottom:6px}
+.app .head img{width:36px;height:36px;border-radius:9px}
+.app h4{margin:0;font-size:17px;line-height:1.25}
+.app p{margin:4px 0 12px;color:var(--muted);font-size:14.5px;flex:1}
+.badge{font-size:12.5px;font-weight:600;border-radius:6px;padding:3px 8px;align-self:flex-start}
+.live{background:rgba(63,185,80,.15);color:var(--accent)}
+.soon{background:rgba(88,166,255,.12);color:var(--accent2)}
+.work{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.w{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.w h4{margin:0 0 4px;font-size:18px}
+.w .meta{color:var(--muted);font-size:13.5px;margin-bottom:10px}
+.w blockquote{margin:12px 0 0;padding:10px 14px;border-left:3px solid var(--accent);color:#c9d1d9;font-size:14.5px;background:rgba(63,185,80,.05);border-radius:0 8px 8px 0}
+.stars{color:#e3b341;font-size:14px}
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.sk{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.sk h4{margin:0 0 8px}
+.sk p{margin:0;color:var(--muted);font-size:14.5px}
+.contact{display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cards a{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;color:var(--text);font-weight:600}
+.cards a span{display:block;color:var(--muted);font-weight:400;font-size:14px}
+footer{padding:26px 0 40px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+.grid.two{grid-template-columns:1fr 1fr}
+@media (max-width:1100px){.grid:not(.two){grid-template-columns:repeat(3,1fr)}.skills{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:900px){
+ .hero,.case,.contact{grid-template-columns:1fr}.work{grid-template-columns:1fr 1fr}.grid:not(.two){grid-template-columns:1fr 1fr}
+ h1{font-size:34px}nav .links a:not(.cta){display:none}
+}
+@media (max-width:560px){
+ .wrap{padding:0 18px}.grid:not(.two),.grid.two,.work,.skills,.cards{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}
+ header{padding:32px 0 24px}h1{font-size:30px}.lead{font-size:17px}.case{padding:18px}.app .shot{height:260px}
+}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Nabeel Ahmed</b><div class="links"><a href="#apps">Apps</a><a href="#work">Client work</a><a href="#skills">Skills</a><a class="cta" href="#contact">Hire me</a></div></div></nav>
+
+<header><div class="wrap hero">
+ <div>
+  <h1>I build apps people <span>actually use</span>.</h1>
+  <p class="lead">Full-stack and mobile developer with 7 years of experience. Android apps in Kotlin and React Native, web apps in Laravel and Next.js, and automations that save teams hours every week. Remote, working mostly with UK and European clients.</p>
+  <div class="btns"><a class="btn1" href="#contact">Work with me</a><a class="btn2" href="#apps">See my apps</a></div>
+ </div>
+ <div class="stats">
+  <div class="stat"><b>10K+</b><span>downloads of Sindh Textbooks on Google Play</span></div>
+  <div class="stat"><b>500K+</b><span>requests served in 12 hours at launch</span></div>
+  <div class="stat"><b>10+</b><span>Android apps built and shipped</span></div>
+  <div class="stat"><b>100%</b><span>Job Success on Upwork, Top Rated</span></div>
+ </div>
+</div></header>
+
+<section id="apps"><div class="wrap">
+ <h2>Featured project</h2>
+ <p class="sub">Built solo, from idea to Play Store to the servers behind it.</p>
+ <div class="case">
+  <img class="feat" src="img/sindh-feature.jpg" alt="Sindh Textbooks app" loading="lazy">
+  <div>
+   <h3><img src="img/sindh-icon.png" alt="">Sindh Textbooks</h3>
+   <span class="badge live">Live on Google Play, 10K+ downloads</span>
+   <p>A free app that lets students in Sindh read and download their official school textbooks on their phones, in English, Urdu and Sindhi.</p>
+   <ul class="pts">
+    <li>The Sindh Education and Literacy Department shared it, and traffic hit 145,000 requests in a single hour.</li>
+    <li>The free hosting plan could not keep up, so I moved the whole backend onto my own server the same day so students could keep reading.</li>
+    <li>Smart search across three languages that understands class numbers in any form, synonyms and typos.</li>
+    <li>Offline downloads, a fast PDF reader, remote config and in-app update prompts.</li>
+   </ul>
+   <div class="tags"><span class="tag">Kotlin</span><span class="tag">Jetpack Compose</span><span class="tag">REST API</span><span class="tag">Linux VPS</span><span class="tag">Cloudflare</span></div>
+   <a href="https://play.google.com/store/apps/details?id=com.nabeelniz.books" target="_blank" rel="noopener">View on Google Play</a>
+  </div>
+ </div>
+
+ <h2 style="margin-top:44px">More apps</h2>
+ <p class="sub">The Feather apps are small, private and free of clutter: no ads, no accounts, no data collected.</p>
+ <div class="grid">
+  <div class="app"><div class="shot"><img src="img/featherpdf-shot.jpg" alt="" loading="lazy"></div><div class="body"><div class="head"><img src="img/featherpdf-icon.png" alt=""><h4>Feather PDF</h4></div><p>A light, fast PDF reader with night mode, sharing and printing.</p><a class="badge live" href="https://play.google.com/store/apps/details?id=com.havenza.featherpdf" target="_blank" rel="noopener">Live on Google Play</a></div></div>
+  <div class="app"><div class="shot"><img src="img/featherdocs-shot.jpg" alt="" loading="lazy"></div><div class="body"><div class="head"><img src="img/featherdocs-icon.png" alt=""><h4>Feather Docs</h4></div><p>Opens Word, Excel, PowerPoint and PDF files in one tiny app, under 1 MB.</p><span class="badge soon">Coming to Google Play</span></div></div>
+  <div class="app"><div class="shot"><img src="img/featherscan-shot.jpg" alt="" loading="lazy"></div><div class="body"><div class="head"><img src="img/featherscan-icon.png" alt=""><h4>Feather Scanner</h4></div><p>Turns receipts, notes and contracts into clean PDFs with offline text recognition.</p><span class="badge soon">Coming to Google Play</span></div></div>
+  <div class="app"><div class="shot"><img src="img/feathersolitaire-shot.jpg" alt="" loading="lazy"></div><div class="body"><div class="head"><img src="img/feathersolitaire-icon.png" alt=""><h4>Feather Solitaire</h4></div><p>Klondike and Spider with winnable deals, built to feel like the classic desktop game.</p><span class="badge soon">Coming to Google Play</span></div></div>
+  <div class="app"><div class="shot"><img src="img/ludonearby-shot.jpg" alt="" loading="lazy"></div><div class="body"><div class="head"><img src="img/ludonearby-icon.png" alt=""><h4>Ludo Nearby</h4></div><p>Multiplayer Ludo over Bluetooth, no internet needed.</p><span class="badge soon">Coming to Google Play</span></div></div>
+  <div class="app"><div class="shot"><img src="img/handy-shot.jpg" alt="" loading="lazy"></div><div class="body"><div class="head"><img src="img/handy-icon.png" alt=""><h4>Handy</h4></div><p>A pocket toolkit: spirit level, compass, sound meter and more. React Native and TypeScript.</p><span class="badge soon">Coming to Google Play</span></div></div>
+  <div class="app"><div class="shot"><img src="img/dimlet-shot.jpg" alt="" loading="lazy"></div><div class="body"><div class="head"><img src="img/dimlet-icon.png" alt=""><h4>Dimlet</h4></div><p>A screen dimmer with a floating quick slider and a Quick Settings tile.</p><span class="badge soon">Coming to Google Play</span></div></div>
+  <div class="app"><div class="shot"><img src="img/apkextractor-shot.jpg" alt="" loading="lazy"></div><div class="body"><div class="head"><img src="img/apkextractor-icon.png" alt=""><h4>APK Extractor</h4></div><p>Back up and share installed apps as APK files, with no extra permissions.</p><span class="badge soon">Coming to Google Play</span></div></div>
+ </div>
+ <div class="grid two" style="margin-top:18px">
+  <div class="app"><div class="body"><div class="head"><img src="img/parcels-icon.png" alt=""><h4>ParcelsPK</h4></div><p>Tracks parcels from every major Pakistani courier in one app. Paste any message and it finds the tracking number and the courier for you.</p><a class="badge live" href="https://play.google.com/store/apps/details?id=com.nabeelniz.parcelspk" target="_blank" rel="noopener">Live on Google Play</a></div></div>
+  <div class="app"><div class="body"><div class="head"><h4>School Portal</h4></div><p>A single-login portal for a school's teachers and students: enrolment, records and class reports. React, Vite and Firebase, running on the free plan.</p><span class="badge soon">In use at a local school</span></div></div>
+ </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+ <h2>Client work</h2>
+ <p class="sub">Recent Upwork projects. Every rated job is 5 stars.</p>
+ <div class="work">
+  <div class="w"><h4>Modern website with AI search</h4><div class="meta">Web app for a client in Germany. Delivered in 1 day.</div><p>Built a modern website with AI-powered search, from requirements to launch.</p><div class="tags"><span class="tag">Web app</span><span class="tag">AI integration</span><span class="tag">API integration</span></div><div class="stars">★★★★★</div><blockquote>"He supported me extremely fast and always had a very good understanding of my requirements. I would definitely work with him again and highly recommend him."</blockquote></div>
+  <div class="w"><h4>Full-stack development for an AI SaaS product</h4><div class="meta">5-month engagement, May to Oct 2026</div><p>Built and extended features across the frontend, backend and AI integrations of a growing SaaS product.</p><div class="tags"><span class="tag">SaaS</span><span class="tag">Full stack</span><span class="tag">AI integration</span></div><div class="stars">★★★★★</div><blockquote>"BIG THANK YOU to Nabeel! Great work and results."</blockquote></div>
+  <div class="w"><h4>One-command VPS setup for an MVP</h4><div class="meta">Install script and guide, delivered in 2 days</div><p>Wrote an install script and step-by-step guide that sets up the client's MVP on a fresh Linux server with HTTPS.</p><div class="tags"><span class="tag">Linux</span><span class="tag">Bash</span><span class="tag">HTTPS</span></div><div class="stars">★★★★★</div><blockquote>"Nabeel did a great job. Install script + Installation guide. Works perfectly."</blockquote></div>
+ </div>
+ <p class="sub" style="margin-top:18px">Plus long-term contract work for a UK digital marketing agency: client dashboards, internal tools, CRM automation, websites and server management.</p>
+</div></section>
+
+<section id="skills"><div class="wrap">
+ <h2>What I work with</h2>
+ <p class="sub">I pick the tool that fits the job, and I am happy to take over an existing codebase.</p>
+ <div class="skills">
+  <div class="sk"><h4>Mobile</h4><p>Kotlin, Jetpack Compose, React Native, Expo, TypeScript, Play Store publishing</p></div>
+  <div class="sk"><h4>Web</h4><p>Laravel, PHP, Next.js, React, Node.js, REST APIs, WordPress, WooCommerce</p></div>
+  <div class="sk"><h4>Automation</h4><p>GoHighLevel, n8n, Zapier, OpenAI API, webhooks, CRM workflows</p></div>
+  <div class="sk"><h4>Infrastructure</h4><p>Linux VPS, Docker, Nginx, Cloudflare, CI scripts, backups and monitoring</p></div>
+ </div>
+</div></section>
+
+<section id="contact"><div class="wrap contact">
+ <div>
+  <h2>Let's build something</h2>
+  <p class="lead">Open to remote contracts and full-time roles. Tell me what you need and I will reply with a clear plan and estimate, usually within a few hours.</p>
+ </div>
+ <div class="cards">
+  <a href="https://www.upwork.com/freelancers/~01adcbe9dda5ac7529" target="_blank" rel="noopener">Upwork<span>Top Rated, 100% Job Success</span></a>
+  <a href="https://www.linkedin.com/in/nabeelniz" target="_blank" rel="noopener">LinkedIn<span>linkedin.com/in/nabeelniz</span></a>
+  <a href="https://github.com/nabeelnizamani" target="_blank" rel="noopener">GitHub<span>github.com/nabeelnizamani</span></a>
+  <a href="https://play.google.com/store/apps/details?id=com.nabeelniz.books" target="_blank" rel="noopener">Google Play<span>Sindh Textbooks</span></a>
+ </div>
+</div></section>
+
+<footer><div class="wrap">Nabeel Ahmed, Hyderabad, Pakistan. Available for remote work worldwide.</div></footer>
+</body>
+</html>
